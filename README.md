@@ -28,13 +28,15 @@ Built from scratch, no UI library, no tracking. **[Source](https://github.com/jo
 <tr>
 <td width="50%" valign="top">
 
-#### 💘 [Charmed](https://github.com/joeyvigil/charmed-dating)
+#### 💘 [Charmed](https://charmed.lol)
 
-<a href="https://github.com/joeyvigil/charmed-dating"><img src="https://raw.githubusercontent.com/joeyvigil/charmed-dating/main/docs/charmed-demo.gif" width="100%" alt="Charmed — landing, search, profiles, and real-time chat"></a>
+<a href="https://charmed.lol"><img src="assets/charmed.gif" width="100%" alt="Charmed — sign up, search, a profile with its shelf of games, and messages"></a>
 
-**A free, no-swipe dating app** — search for people by what matters to you and message anyone. A React web app and a React Native mobile app share one **FastAPI** backend and a single real-time WebSocket, running in production on a **$0 cloud stack**.
+**A free, no-swipe dating site for people who play games** — search by what people play, see their shelf of favorites, and message anyone in real time. A **Rust** API, a React website, and Postgres share **one small server**, load tested at **160 requests a second** against 100,000 generated profiles.
 
-**[Live demo](https://charmed.lol)** &nbsp;·&nbsp; **[Source](https://github.com/joeyvigil/charmed-dating)** &nbsp;·&nbsp; FastAPI · React · React Native · Postgres · WebSockets · 122 tests
+**[Live site](https://charmed.lol)** &nbsp;·&nbsp; Rust · Axum · React · TypeScript · Postgres · WebSockets · Docker · 150+ tests
+
+<sub>Rebuilt from an earlier version with a React Native app: **[source](https://github.com/joeyvigil/charmed-dating)** · FastAPI · React · React Native</sub>
 
 </td>
 <td width="50%" valign="top">
