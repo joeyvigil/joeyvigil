@@ -32,7 +32,7 @@ Built from scratch, no UI library, no tracking. **[Source](https://github.com/jo
 
 <a href="https://demo.charmed.lol"><img src="assets/charmed.gif" width="100%" alt="Charmed — sign up, search, a profile with its shelf of games, and messages"></a>
 
-**A free, no-swipe dating site for people who play games** — search by what people play, see their shelf of favorites, and message anyone in real time. A **Rust** API, a React website, and Postgres share **one small server**, load tested at **160 requests a second** against 100,000 generated profiles.
+**A free, no-swipe dating site where you meet people who love the games you love** — video games, board games, sports and more. Search by what people play, see their shelf of favorites, and message anyone in real time. A **Rust** API, a React website, and Postgres share **one small server**, load tested at **160 requests a second** against 100,000 generated profiles.
 
 **[Try the demo](https://demo.charmed.lol)** (one click, no sign-up) &nbsp;·&nbsp; **[Live site](https://charmed.lol)** &nbsp;·&nbsp; Rust · Axum · React · TypeScript · Postgres · WebSockets · Docker · 150+ tests
 
